@@ -17,10 +17,11 @@
   <meta name="citation_author" content="Yun Cheng">
   <meta name="citation_author" content="Olga Saukh">
   <meta name="citation_publication_date" content="2026/10/27">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR 2027)">
   <meta name="citation_arxiv_id" content="2610.37110">
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.37110">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261116-device-note-2">
+  <link rel="stylesheet" href="style.css?v=20261217-iclr">
   <link rel="stylesheet" href="method-animation.css?v=20261102-thicker-borders">
   <script src="analytics.js?v=20261030-private-analytics" defer></script>
   <script src="i18n.js?v=20261113-device" defer></script>
@@ -42,6 +43,7 @@
 
   <main id="main">
     <section id="top" class="hero shell">
+      <p class="venue-badge" translate="no">ICLR 2027</p>
       <p class="project-name" translate="no">ReSeed:</p>
       <h1><span class="hero-title-line">A <em>first-step bias</em> restores lost diversity</span>
         <span class="hero-title-line">in diffusion model distillation.</span></h1>
@@ -100,14 +102,15 @@
 
     <section id="abstract" class="section shell closing-grid"><div><h2>Summary</h2><p>Distilled diffusion models can produce similar outputs from different initial noises. ReSeed trains added bias parameters to match the teacher's first-interval velocity and applies them only during the first student step.</p><p>Experiments on SD3-Medium, SD3.5-Medium, FLUX.1-dev, and Wan2.1 show higher same-prompt feature diversity. The method keeps the original student weights frozen and uses the same number of sampling steps.</p></div><aside class="limitations"><span class="note-label">Limitations</span><ul><li>Training requires a teacher trajectory over the first denoising interval.</li><li>We evaluate flow-matching transformers. Other architectures have not been tested.</li><li>Higher feature diversity can reduce preference scores or text alignment.</li></ul></aside></section>
 
-    <section id="citation" class="section citation-section"><div class="shell citation-inner"><div><div class="section-kicker">Citation</div><h2>BibTeX</h2><p>arXiv:2610.37110 · 2026</p></div><div class="citation-code"><button id="copy-citation" class="copy-button" type="button" aria-label="Copy BibTeX citation">Copy BibTeX</button><pre><code id="bibtex">@misc{tang2026reseed,
-  title  = {A First-Step Bias Restores Lost Diversity in Diffusion Model Distillation},
-  author = {Tang, Wenwu and Wang, Dong and Cheng, Yun and Saukh, Olga},
-  year   = {2026},
-  eprint = {2610.37110},
+    <section id="citation" class="section citation-section"><div class="shell citation-inner"><div><div class="section-kicker">Citation</div><h2>BibTeX</h2><p translate="no">ICLR 2027 · arXiv:2610.37110</p></div><div class="citation-code"><button id="copy-citation" class="copy-button" type="button" aria-label="Copy BibTeX citation">Copy BibTeX</button><pre><code id="bibtex">@inproceedings{tang2027reseed,
+  title     = {A First-Step Bias Restores Lost Diversity in Diffusion Model Distillation},
+  author    = {Tang, Wenwu and Wang, Dong and Cheng, Yun and Saukh, Olga},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  eprint    = {2610.37110},
   archivePrefix = {arXiv},
-  primaryClass = {cs.CV},
-  url    = {https://arxiv.org/abs/2610.37110}
+  primaryClass  = {cs.CV},
+  url       = {https://arxiv.org/abs/2610.37110}
 }</code></pre></div></div></section>
   </main>
   <footer class="site-footer"><div class="shell footer-inner"><div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>ReSeed<span class="brand-dot">.</span></span></div><p>Diversity recovery for few-step diffusion models.</p><a href="#top">Back to top ↑</a></div></footer>
